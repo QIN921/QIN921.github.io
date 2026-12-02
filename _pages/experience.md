@@ -15,7 +15,7 @@ permalink: /experience/
 
 - Contributed a reference-frame mechanism to a codebook-based face restoration model for a standards-compatible solution.
 - Led end-to-end work on loss-resilient neural reconstruction and video-tokenizer-based feature coding, targeting perceptual quality and temporal consistency at extremely low bitrates.
-- Outcomes include **Every Packet Counts** (**ACM MM 2026, Oral**, co-first author) and **Efficient Generative Video Compression with Causal Latent Modeling** (first author; **submitted to AAAI 2027**).
+- Outcomes include **Every Packet Counts** (**ACM MM 2026, Oral**, co-first author) and **Efficient Generative Video Compression with Causal Latent Modeling** (first author; **accepted at AAAI 2027**).
 
 ### Generative Image Compression at Ultra-Low Bitrates
 

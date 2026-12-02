@@ -16,7 +16,7 @@ lang: zh-CN
 
 ## 🔥 动态
 
-- **2026 年：**成果发表于 **ACM MM（Oral）、ECCV、TCSVT、TIP、TBC 和 ISCAS**，参与 **LoViF 研讨会报告**并发布 **arXiv 预印本**；6–8 月在**字节跳动**实习。
+- **2026 年：**生成式视频压缩论文获 **AAAI 2027** 接收。其他成果发表于 **ACM MM（Oral）、ECCV、TCSVT、TIP、TBC 和 ISCAS**，参与 **LoViF 研讨会报告**并发布 **arXiv 预印本**；6–8 月在**字节跳动**实习。
 - **2025 年：**成果发表于 **AAAI、ISCAS 和 VCIP**；获得**国家奖学金**；开始华为极低码率人像视频编码合作项目。
 - **2024 年：**本科毕业于**华中科技大学**，进入**上海交通大学**攻读硕士，师从鲁国老师，开展神经图像与视频压缩研究。
 - **2023 年：**以第一作者在 **IEEE ICC 2023** 发表论文，并完成华中科技大学杨鹏老师课题组科研实习。
@@ -24,6 +24,9 @@ lang: zh-CN
 
 ## 📝 代表论文
 
+- **[Efficient Generative Video Compression with Causal Latent Modeling]({{ "/publications/#causal-latent-video-compression" | relative_url }})** · AAAI 2027 · 第一作者
+- **[Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec](https://arxiv.org/abs/2611.30154)** · arXiv 2026 · 共同第一作者<br>
+  PICS 在编码和单步扩散解码时保留原图特征，以重建图像细节。
 - **[Dual-Representation Image Compression](https://ieeexplore.ieee.org/abstract/document/11711195/)** · TCSVT 2026 · 第一作者  
   结合显式语义与隐式纹理，实现超低码率下的图像压缩。
 - **[Every Packet Counts](https://arxiv.org/abs/2608.11096)** · ACM MM 2026，Oral · 共同第一作者  

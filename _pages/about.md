@@ -20,7 +20,7 @@ My work explores learned image and video compression, including the distortion鈥
 
 ## 馃敟 News
 
-- **2026:** Papers at **ACM MM (Oral), ECCV, TCSVT, TIP, TBC and ISCAS**, plus **LoViF workshop reports** and an **arXiv preprint**. Interned at **ByteDance** from June to August.
+- **2026:** Our generative video compression paper was accepted at **AAAI 2027**. Papers at **ACM MM (Oral), ECCV, TCSVT, TIP, TBC and ISCAS**, plus **LoViF workshop reports** and **arXiv preprints**. Interned at **ByteDance** from June to August.
 - **2025:** Papers at **AAAI, ISCAS and VCIP**; received the **National Scholarship**; started a Huawei collaboration on ultra-low-bitrate facial video coding.
 - **2024:** Graduated from **HUST** and started my master鈥檚 studies at **SJTU** with Prof. Guo Lu. Began research on neural image and video compression.
 - **2023:** Published my first-author paper at **IEEE ICC 2023** and completed my research internship with Prof. Peng Yang at **HUST**.
@@ -28,6 +28,9 @@ My work explores learned image and video compression, including the distortion鈥
 
 ## 馃摑 Selected Publications
 
+- **[Efficient Generative Video Compression with Causal Latent Modeling]({{ "/publications/#causal-latent-video-compression" | relative_url }})** 路 AAAI 2027 路 First author
+- **[Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec](https://arxiv.org/abs/2611.30154)** 路 arXiv 2026 路 Co-first author<br>
+  PICS preserves source image features during encoding and one-step diffusion decoding.
 - **[Dual-Representation Image Compression](https://ieeexplore.ieee.org/abstract/document/11711195/)** 路 TCSVT 2026 路 First author  
   Explicit semantics and implicit textures for image compression at ultra-low bitrates.
 - **[Every Packet Counts](https://arxiv.org/abs/2608.11096)** 路 ACM MM 2026, Oral 路 Co-first author  

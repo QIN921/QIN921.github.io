@@ -1,5 +1,43 @@
 [
   {
+    "title": "Efficient Generative Video Compression with Causal Latent Modeling",
+    "id": "causal-latent-video-compression",
+    "authors": [
+      "Chuqin Zhou",
+      "Xiaoyue Ling",
+      "Yunuo Chen",
+      "Yongqi Zhai",
+      "Jing Wang",
+      "Guo Lu"
+    ],
+    "author_urls": {
+      "Chuqin Zhou": "https://openreview.net/profile?id=~Chuqin_Zhou1",
+      "Xiaoyue Ling": "https://openreview.net/profile?id=~Xiaoyue_Ling1",
+      "Yunuo Chen": "https://openreview.net/profile?id=~Yunuo_Chen1",
+      "Yongqi Zhai": "https://openreview.net/profile?id=~Yongqi_Zhai1",
+      "Jing Wang": "https://openreview.net/profile?id=~Jing_Wang18",
+      "Guo Lu": "https://openreview.net/profile?id=~Guo_Lu2"
+    },
+    "year": 2027,
+    "venue": "Accepted at AAAI 2027",
+    "venue_short": "AAAI"
+  },
+  {
+    "title": "Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec",
+    "authors": [
+      "Chuqin Zhou*",
+      "Xiaoyue Ling*",
+      "Yuhang Wei",
+      "Yunuo Chen",
+      "Guo Lu"
+    ],
+    "year": 2026,
+    "venue": "arXiv preprint arXiv:2611.30154",
+    "url": "https://arxiv.org/abs/2611.30154",
+    "pdf": "https://arxiv.org/pdf/2611.30154",
+    "venue_short": "arXiv"
+  },
+  {
     "title": "Large language model for lossless image compression with visual prompts",
     "authors": [
       "Junhao Du",

@@ -33,10 +33,12 @@ class MigrationTests(unittest.TestCase):
     def test_scholar_publications_and_github_avatar(self):
         page = (SITE / 'publications/index.html').read_text()
         expected = json.loads((ROOT / '_data/publications.json').read_text())
-        self.assertEqual(len(expected), 14)
+        self.assertEqual(len(expected), 16)
         for paper in expected:
             self.assertIn(paper['title'], page)
-            self.assertIn(paper['url'].replace('&', '&amp;'), page)
+            if paper.get('url'):
+                self.assertIn(paper['url'].replace('&', '&amp;'), page)
+        self.assertNotIn('href=""', page)
         self.assertNotIn('Year not specified', page)
         self.assertNotIn('Perceptual Neural Video Compression with Video Variational AutoEncoder', page)
         self.assertIn('publication__oral', page)
