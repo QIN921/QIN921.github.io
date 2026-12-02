@@ -24,7 +24,8 @@ lang: zh-CN
 
 ## 📝 代表论文
 
-- **[Efficient Generative Video Compression with Causal Latent Modeling]({{ "/publications/#causal-latent-video-compression" | relative_url }})** · AAAI 2027 · 第一作者
+- **[Efficient Generative Video Compression with Causal Latent Modeling]({{ "/publications/#causal-latent-video-compression" | relative_url }})** · AAAI 2027 · 第一作者<br>
+  CGVC 复用先前视频帧的特征，在极低码率下保持画面连贯，并在 RTX 5090 上以每秒 39 帧解码 720p 视频。
 - **[Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec](https://arxiv.org/abs/2611.30154)** · arXiv 2026 · 共同第一作者<br>
   PICS 在编码和单步扩散解码时保留原图特征，以重建图像细节。
 - **[Dual-Representation Image Compression](https://ieeexplore.ieee.org/abstract/document/11711195/)** · TCSVT 2026 · 第一作者  
@@ -40,7 +41,7 @@ lang: zh-CN
 
 - **[字节跳动 · 视频编码实习]({{ "/experience/#bytedance--video-coding-and-model-deployment-intern" | relative_url }})** · 2026.06–2026.08  
   内容自适应编码、VMAF 预测，以及模型训练与评估。
-- **[华为合作 · 极低码率视频编码]({{ "/experience/#ultra-low-bitrate-hd-facial-video-coding--huawei-collaboration" | relative_url }})** · 2025.09–至今  
+- **[华为合作 · 极低码率视频编码]({{ "/experience/#ultra-low-bitrate-hd-facial-video-coding--huawei-collaboration" | relative_url }})** · 2025.09–2026.11  
   人像视频修复、抗丢包神经重建与视频 Tokenizer 特征编码。
 - **[华为合作 · 低码率视频编码]({{ "/experience/#low-bitrate-video-coding--huawei-collaboration" | relative_url }})** · 2024.07–2025.07  
   感知优化神经视频压缩与轻量、标准兼容的视频增强。

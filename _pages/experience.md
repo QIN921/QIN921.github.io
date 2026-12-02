@@ -11,7 +11,7 @@ permalink: /experience/
 
 ### Ultra-Low-Bitrate HD Facial Video Coding · Huawei Collaboration
 
-*Sep. 2025 – Present*
+*Sep. 2025 – Nov. 2026*
 
 - Contributed a reference-frame mechanism to a codebook-based face restoration model for a standards-compatible solution.
 - Led end-to-end work on loss-resilient neural reconstruction and video-tokenizer-based feature coding, targeting perceptual quality and temporal consistency at extremely low bitrates.

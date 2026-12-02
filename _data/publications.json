@@ -2,6 +2,7 @@
   {
     "title": "Efficient Generative Video Compression with Causal Latent Modeling",
     "id": "causal-latent-video-compression",
+    "summary": "CGVC reuses features from earlier frames to maintain temporal consistency at ultra-low bitrates, decoding 720p video at 39 fps on an RTX 5090.",
     "authors": [
       "Chuqin Zhou",
       "Xiaoyue Ling",

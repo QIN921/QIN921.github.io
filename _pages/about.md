@@ -28,7 +28,8 @@ My work explores learned image and video compression, including the distortion�
 
 ## 📝 Selected Publications
 
-- **[Efficient Generative Video Compression with Causal Latent Modeling]({{ "/publications/#causal-latent-video-compression" | relative_url }})** · AAAI 2027 · First author
+- **[Efficient Generative Video Compression with Causal Latent Modeling]({{ "/publications/#causal-latent-video-compression" | relative_url }})** · AAAI 2027 · First author<br>
+  CGVC reuses features from earlier frames to maintain temporal consistency at ultra-low bitrates, decoding 720p video at 39 fps on an RTX 5090.
 - **[Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec](https://arxiv.org/abs/2611.30154)** · arXiv 2026 · Co-first author<br>
   PICS preserves source image features during encoding and one-step diffusion decoding.
 - **[Dual-Representation Image Compression](https://ieeexplore.ieee.org/abstract/document/11711195/)** · TCSVT 2026 · First author  
@@ -44,7 +45,7 @@ My work explores learned image and video compression, including the distortion�
 
 - **[ByteDance · Video Coding Intern]({{ "/experience/#bytedance--video-coding-and-model-deployment-intern" | relative_url }})** · Jun.–Aug. 2026  
   Content-adaptive encoding, VMAF prediction, and model training and evaluation.
-- **[Huawei Collaboration · Ultra-Low-Bitrate Video Coding]({{ "/experience/#ultra-low-bitrate-hd-facial-video-coding--huawei-collaboration" | relative_url }})** · Sep. 2025–Present  
+- **[Huawei Collaboration · Ultra-Low-Bitrate Video Coding]({{ "/experience/#ultra-low-bitrate-hd-facial-video-coding--huawei-collaboration" | relative_url }})** · Sep. 2025–Nov. 2026  
   Facial video restoration, loss-resilient reconstruction, and video-tokenizer feature coding.
 - **[Huawei Collaboration · Low-Bitrate Video Coding]({{ "/experience/#low-bitrate-video-coding--huawei-collaboration" | relative_url }})** · Jul. 2024–Jul. 2025  
   Perceptual neural compression and lightweight, standards-compatible video enhancement.

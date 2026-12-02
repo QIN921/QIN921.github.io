@@ -3,6 +3,7 @@
   <p class="publication__authors">{% assign authors = include.paper.authors_preview | default: include.paper.authors %}{% for author in authors %}{% assign profile = include.paper.author_urls[author] %}{% if profile %}<a href="{{ profile | escape }}">{% endif %}{% if author contains 'Chuqin Zhou' %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% if profile %}</a>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
   {% if include.paper.authors_preview %}<details class="publication__all-authors"><summary>All authors</summary><p>{% for author in include.paper.authors %}{% if author contains 'Chuqin Zhou' %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p></details>{% endif %}
   {% if include.paper.venue != '' %}<p class="publication__venue"><em>{{ include.paper.venue | escape }}</em></p>{% endif %}
+  {% if include.paper.summary %}<p>{{ include.paper.summary | escape }}</p>{% endif %}
   {% if include.paper.url %}
     <p class="publication__links"><a href="{{ include.paper.url | escape }}">Paper</a>{% if include.paper.pdf %} · <a href="{{ include.paper.pdf | escape }}">PDF</a>{% endif %}{% if include.paper.scholar_url %} · <a href="{{ include.paper.scholar_url | escape }}">Google Scholar</a>{% endif %}</p>
   {% endif %}
